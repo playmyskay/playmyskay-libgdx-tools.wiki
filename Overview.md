@@ -1,4 +1,4 @@
 Welcome to the playmyskay-libgdx-tools wiki!
 
-GridCreator
+[GridCreator](https://github.com/playmyskay/playmyskay-libgdx-tools/wiki/GridCreator)
 
