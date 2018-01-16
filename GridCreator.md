@@ -1,5 +1,12 @@
-# Description
+# Common
+## Source
+
+## Description
 This helper class is able to construct visible grids on all planes (xy, xz, yz) (i.e. for debugging purposes). The grids can be customized by color, size and position.
+
+[fullscreen](https://raw.githubusercontent.com/playmyskay/wikistuff/master/DebugGridCreator01.png)
+![](https://github.com/playmyskay/wikistuff/blob/master/DebugGridCreator01.png)
+
 
 # Usage examples
 
