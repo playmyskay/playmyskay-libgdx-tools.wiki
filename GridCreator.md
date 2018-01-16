@@ -3,11 +3,14 @@
 [GridCreator.java](https://github.com/playmyskay/playmyskay-libgdx-tools/blob/72a982ed04d420e29a2e552ee98c5358ddac590d/src/main/java/com/playmyskay/debug/GridCreator.java)
 
 ## Description
-This helper class is able to construct visible grids on all planes (xy, xz, yz) (i.e. for debugging purposes). The grids can be customized by color, size and position.
+This helper class is able to construct visible grids on all planes (xy, xz, yz) (i.e. for debugging purposes). The grids can be customized by color, size and position. The current implementation returns an object of type ModelInstance which must be rendered by a ModelBatch.
 
 [fullscreen](https://raw.githubusercontent.com/playmyskay/wikistuff/master/DebugGridCreator01.png)
 ![](https://github.com/playmyskay/wikistuff/blob/master/DebugGridCreator01.png)
 
+## Recommendations
+
+Render with depthFunc = GL_FALSE otherwise the grid lines could be conflict with other vertices. Furthermore you should render the grids before rendering the entire world.
 
 # Usage examples
 
