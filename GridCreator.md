@@ -13,7 +13,7 @@ This helper class is able to construct visible grids on all planes (xy, xz, yz) 
 
 ## Recommendations
 
-Render with depthFunc = GL_FALSE otherwise the grid lines could be conflict with other vertices. Furthermore you should render the grids before rendering the entire world.
+Render with depthFunc = GL_FALSE otherwise the grid lines could be conflict with other vertices (i.e. lines). Furthermore you should render the grids before rendering the entire world.
 
 # Usage examples
 
