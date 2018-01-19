@@ -5,6 +5,9 @@
 ## Description
 This helper class is able to construct visible grids on all planes (xy, xz, yz) (i.e. for debugging purposes). The grids can be customized by color, size and position. The current implementation returns an object of type ModelInstance which must be rendered by a ModelBatch.
 
+[fullscreen](https://raw.githubusercontent.com/playmyskay/wikistuff/master/DebugGridCreator03.png)
+![](https://github.com/playmyskay/wikistuff/blob/master/DebugGridCreator03.png)
+
 [fullscreen](https://raw.githubusercontent.com/playmyskay/wikistuff/master/DebugGridCreator01.png)
 ![](https://github.com/playmyskay/wikistuff/blob/master/DebugGridCreator01.png)
 
